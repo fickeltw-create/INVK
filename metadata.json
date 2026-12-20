@@ -1,0 +1,6 @@
+{
+  "name": "Innovatek SRL",
+  "description": "Cabinet de conseil basé à Bruxelles : transport, informatique (IT) et immobilier. Découvrez aussi notre branche construction modulaire Modura.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
