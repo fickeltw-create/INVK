@@ -4,13 +4,15 @@ import { SCENE_COLORS } from './sceneUtils';
 
 THREE.Cache.enabled = true;
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 export const MODEL_URLS = {
-  ship: '/models/ship.glb',
-  truck: '/models/truck.glb',
-  plane: '/models/plane.glb',
-  house: '/models/house.glb',
-  building: '/models/building.glb',
-  computer: '/models/computer.glb',
+  ship: `${BASE_URL}models/ship.glb`,
+  truck: `${BASE_URL}models/truck.glb`,
+  plane: `${BASE_URL}models/plane.glb`,
+  house: `${BASE_URL}models/house.glb`,
+  building: `${BASE_URL}models/building.glb`,
+  computer: `${BASE_URL}models/computer.glb`,
 } as const;
 
 export type ModelKey = keyof typeof MODEL_URLS;

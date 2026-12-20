@@ -11,12 +11,14 @@ import {
 /**
  * Generated visual assets (exact paths returned by generate_image).
  */
+const BASE_URL = import.meta.env.BASE_URL;
+
 export const IMAGES = {
-  moduraHouse: '/src/assets/images/modura_modular_house_1797769983986.jpg',
-  transportHub: '/src/assets/images/transport_logistics_advisory_1797769983806.jpg',
-  itWorkspace: '/src/assets/images/it_strategy_workspace_1797769982962.jpg',
-  brusselsOffice: '/src/assets/images/brussels_advisory_office_1797769985580.jpg',
-  teamPortrait: '/src/assets/images/team_consultant_portrait_1797769985116.jpg',
+  moduraHouse: `${BASE_URL}src/assets/images/modura_modular_house_1797769983986.jpg`,
+  transportHub: `${BASE_URL}src/assets/images/transport_logistics_advisory_1797769983806.jpg`,
+  itWorkspace: `${BASE_URL}src/assets/images/it_strategy_workspace_1797769982962.jpg`,
+  brusselsOffice: `${BASE_URL}src/assets/images/brussels_advisory_office_1797769985580.jpg`,
+  teamPortrait: `${BASE_URL}src/assets/images/team_consultant_portrait_1797769985116.jpg`,
 } as const;
 
 /**
